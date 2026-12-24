@@ -24,7 +24,7 @@
     "dpa_link": "Els plans per a organitzacions inclouen un <b>Acord de processament de dades</b>. <a href=\"{0}\" target=\"_blank\">Previsualitzeu aquest document</a> i genereu una versió personalitzada en subscriure-vos.",
     "dpa_title": "Acord de protecció de dades (APD)",
     "dpa_signed": "S'ha signat un APD per a aquesta subscripció. El podeu baixar si feu clic al botó de sota. Contacteu amb nosaltres mitjançant la <a href=\"{0}\">pàgina d'assistència</a> si voleu actualitzar la informació de la vostra organització.",
-    "dpa_generated": "Hi ha disponible una APD per a aquesta subscripció. La podeu <b>baixar</b> si feu clic al botó de sota. L'APD només s'activarà una vegada el <b>signeu</b> i ens el <b>retorneu</b>. Podeu contactar amb nosaltres mitjançant la <a href=\"{0}\">pàgina d'assistència</a>si voleu actualitzar la informació de la vostra organització.",
+    "dpa_generated": "Hi ha disponible un APD per a aquesta subscripció. El podeu <b>baixar</b> si feu clic al botó de sota. L'APD només s'activarà una vegada el <b>signeu</b> i ens el <b>retorneu</b>. Podeu contactar amb nosaltres mitjançant la <a href=\"{0}\">pàgina d'assistència</a> si voleu actualitzar la informació de la vostra organització.",
     "dpa_downloadUnsigned": "Baixa l'APD per signar",
     "dpa_sendSigned": "Retorna l'APD signat",
     "dpa_download": "Baixa l'APD",
@@ -101,7 +101,7 @@
     "price_monthly": "{0} € al mes",
     "price_yearly": "{0} € a l'any",
     "renews": "Renovacions: {0}",
-    "canceled": "Subscripció cancel·lada.<br>Beneficis actius fins al <strong>{0}</strong>.",
+    "canceled": "S'ha cancel·lat la subscripció.<br>Beneficis actius fins al <strong>{0}</strong>.",
     "processing_success": "S'ha activat la vostra subscripció correctament. Gràcies pel suport!",
     "stripe_switch": "Canvia de pla",
     "stripe_renew": "Renova la subscripció",
@@ -128,5 +128,7 @@
     "admin_giftTab": "Regala una subscripció",
     "show_admin_only": "Mostra només els regals d'administradors",
     "confirmCancel": "Voleu cancel·lar la subscripció gratuïta que es va compartir amb vós?",
-    "yourPlanIs": "El vostre pla: {0}"
+    "yourPlanIs": "El vostre pla: {0}",
+    "removeCard": "Elimina el mitjà de pagament",
+    "removeCardConfirm": "Esteu a punt d'eliminar el vostre mitjà de pagament. Això no cancel·larà la vostra subscripció, i podreu afegir un nou mitjà de pagament abans de la seva renovació. Segur que voleu continuar?"
 }
